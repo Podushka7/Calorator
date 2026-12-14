@@ -20,6 +20,6 @@
 </PackageReference>
 </ItemGroup>
 <ItemGroup>
-<ProjectReference Include="..\Calorator-main\Calorator.BarcodeRecognition.csproj"/>
+<ProjectReference Include="..\Calorator.BarcodeRecognition.csproj"/>
 </ItemGroup>
 </Project>

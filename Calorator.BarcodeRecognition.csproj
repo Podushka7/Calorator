@@ -10,4 +10,9 @@
   <ItemGroup>
     <PackageReference Include="ZXing.Net.Bindings.Windows.Compatibility" Version="0.16.16" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Tests\**\*.cs" />
+    <Compile Remove="Calorator.Database\**\*.cs" />
+    <Compile Remove="Calorator.Database.Tests\**\*.cs" />
+  </ItemGroup>
 </Project>

@@ -1,0 +1,443 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Interface\\Calorator.Interface.csproj": {}
+  },
+  "projects": {
+    "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Denis\\Calorator-Denis\\Calorator.BusinessLogic\\Calorator.BusinessLogic.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Denis\\Calorator-Denis\\Calorator.BusinessLogic\\Calorator.BusinessLogic.csproj",
+        "projectName": "Calorator.BusinessLogic",
+        "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Denis\\Calorator-Denis\\Calorator.BusinessLogic\\Calorator.BusinessLogic.csproj",
+        "packagesPath": "C:\\Users\\bogdan\\.nuget\\packages\\",
+        "outputPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Denis\\Calorator-Denis\\Calorator.BusinessLogic\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\bogdan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Grisha\\Calorator-Grisha\\Calorator.Database\\Calorator.Database.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Grisha\\Calorator-Grisha\\Calorator.Database\\Calorator.Database.csproj",
+        "projectName": "Calorator.Database",
+        "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Grisha\\Calorator-Grisha\\Calorator.Database\\Calorator.Database.csproj",
+        "packagesPath": "C:\\Users\\bogdan\\.nuget\\packages\\",
+        "outputPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Grisha\\Calorator-Grisha\\Calorator.Database\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\bogdan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.Sqlite": {
+              "target": "Package",
+              "version": "[10.0.12, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Integrated\\Calorator.Integration\\Calorator.Integration.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Integrated\\Calorator.Integration\\Calorator.Integration.csproj",
+        "projectName": "Calorator.Integration",
+        "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Integrated\\Calorator.Integration\\Calorator.Integration.csproj",
+        "packagesPath": "C:\\Users\\bogdan\\.nuget\\packages\\",
+        "outputPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Integrated\\Calorator.Integration\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\bogdan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Denis\\Calorator-Denis\\Calorator.BusinessLogic\\Calorator.BusinessLogic.csproj": {
+                "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Denis\\Calorator-Denis\\Calorator.BusinessLogic\\Calorator.BusinessLogic.csproj"
+              },
+              "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Grisha\\Calorator-Grisha\\Calorator.Database\\Calorator.Database.csproj": {
+                "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Grisha\\Calorator-Grisha\\Calorator.Database\\Calorator.Database.csproj"
+              },
+              "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Core\\Calorator.Core.csproj": {
+                "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Core\\Calorator.Core.csproj"
+              },
+              "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-main\\Calorator-main\\Calorator.BarcodeRecognition.csproj": {
+                "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-main\\Calorator-main\\Calorator.BarcodeRecognition.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Core\\Calorator.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Core\\Calorator.Core.csproj",
+        "projectName": "Calorator.Core",
+        "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Core\\Calorator.Core.csproj",
+        "packagesPath": "C:\\Users\\bogdan\\.nuget\\packages\\",
+        "outputPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\bogdan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Denis\\Calorator-Denis\\Calorator.BusinessLogic\\Calorator.BusinessLogic.csproj": {
+                "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Denis\\Calorator-Denis\\Calorator.BusinessLogic\\Calorator.BusinessLogic.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Interface\\Calorator.Interface.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Interface\\Calorator.Interface.csproj",
+        "projectName": "Calorator.Interface",
+        "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Interface\\Calorator.Interface.csproj",
+        "packagesPath": "C:\\Users\\bogdan\\.nuget\\packages\\",
+        "outputPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Interface\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\bogdan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Integrated\\Calorator.Integration\\Calorator.Integration.csproj": {
+                "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Integrated\\Calorator.Integration\\Calorator.Integration.csproj"
+              },
+              "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Core\\Calorator.Core.csproj": {
+                "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Linar\\Calorator-Linar\\Calorator.Core\\Calorator.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-main\\Calorator-main\\Calorator.BarcodeRecognition.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-main\\Calorator-main\\Calorator.BarcodeRecognition.csproj",
+        "projectName": "Calorator.BarcodeRecognition",
+        "projectPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-main\\Calorator-main\\Calorator.BarcodeRecognition.csproj",
+        "packagesPath": "C:\\Users\\bogdan\\.nuget\\packages\\",
+        "outputPath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-main\\Calorator-main\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\bogdan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "ZXing.Net.Bindings.Windows.Compatibility": {
+              "target": "Package",
+              "version": "[0.16.16, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

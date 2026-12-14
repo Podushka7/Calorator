@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "LUnz5nBm1iE=",
+  "success": true,
+  "projectFilePath": "E:\\Учёба Горхоз\\5 семестр\\Технологии программирования\\Курсач\\Calorator-Grisha\\Calorator-Grisha\\Calorator.BarcodeRecognition.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bogdan\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.11\\microsoft.win32.systemevents.10.0.11.nupkg.sha512",
+    "C:\\Users\\bogdan\\.nuget\\packages\\system.drawing.common\\10.0.11\\system.drawing.common.10.0.11.nupkg.sha512",
+    "C:\\Users\\bogdan\\.nuget\\packages\\zxing.net\\0.16.11\\zxing.net.0.16.11.nupkg.sha512",
+    "C:\\Users\\bogdan\\.nuget\\packages\\zxing.net.bindings.windows.compatibility\\0.16.16\\zxing.net.bindings.windows.compatibility.0.16.16.nupkg.sha512"
+  ],
+  "logs": []
+}

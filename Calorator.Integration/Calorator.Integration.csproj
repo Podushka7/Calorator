@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Calorator-Denis\Calorator-Denis\Calorator.BusinessLogic\Calorator.BusinessLogic.csproj" />
+    <ProjectReference Include="..\..\Calorator-Grisha\Calorator-Grisha\Calorator.Database\Calorator.Database.csproj" />
+    <ProjectReference Include="..\..\Calorator-Linar\Calorator-Linar\Calorator.Core\Calorator.Core.csproj" />
+    <ProjectReference Include="..\..\Calorator-main\Calorator-main\Calorator.BarcodeRecognition.csproj" />
+  </ItemGroup>
+</Project>
